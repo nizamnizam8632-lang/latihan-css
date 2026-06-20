@@ -1,0 +1,48 @@
+.Amazon-button {
+    text-decoration: none;
+    font-family: "Arial", sans-serif;
+    color: rgb(0, 113, 133);
+    font-size: 18px;
+}
+.product-title {
+    font-family: "Arial", sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: black;
+}
+
+.product-price {
+    font-family: "Arial", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: green;
+}
+
+.product-delivery {
+    font-family: "Arial", sans-serif;
+    font-size: 16px;
+    color: gray;
+}
+.Amazon1-button {
+    background-color: rgb(255, 216, 20);
+    font-family: "Arial", sans-serif;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.Amazon2-button {
+    background-color: rgb(255, 164, 28);
+    font-family: "Arial", sans-serif;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 50px;
+    cursor: pointer;
+}

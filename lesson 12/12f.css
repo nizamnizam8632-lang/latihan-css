@@ -1,0 +1,45 @@
+.flex1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    padding: 10px;
+    background-color: rgb(187, 10, 187);
+    font-family: Arial;
+}
+
+.text{
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.search{
+    background-color: white;
+    color: black;
+    padding: 5px 10px;
+    border-radius: 50px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    width: 500px
+}  
+
+.search input{
+    border: none;
+    outline: none;
+}
+
+.btn button{
+  background-color: rgb(187, 10, 187);
+  color: white;              
+  padding: 10px 20px;       
+  border: 1px solid white;                    
+  cursor: pointer;           
+}
+
+.btn button:hover{
+  background-color: rgb(128, 4, 128);
+  color: rgb(187, 10, 187);
+}

@@ -1,0 +1,39 @@
+body{
+    font-family: Arial;
+}
+.flex1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    width: 300px;
+}
+
+.flex2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    width: 300px;
+}
+
+.flex3{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    width: 300px;
+}
+
+.oval{
+    width: 30px;              
+    height: 20px;             
+    background-color: blue;   
+    color: white;            
+    display: flex;            
+    align-items: center;      
+    justify-content: center;  
+    border-radius: 50px;           
+    font-size: 14px;
+    font-weight: bold;
+}

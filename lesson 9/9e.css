@@ -1,0 +1,30 @@
+.tweet-box {
+    border: 1px white solid;
+    display: flex;
+    align-items: center;
+    width: 400px;
+    height: 40px;
+    padding: 10px;
+    box-shadow: 0px 0px 3px 0px black;
+}
+.gambar {
+    height: 50px;
+    width: 50px;
+    border-radius: 100px;
+}
+.chat {
+    font-family: Montserrat;
+    color: gray;
+    margin-left: 10px;
+}
+.button {
+    background-color: rgb(0, 113, 277);
+    color: white;
+    font-family: Montserrat;
+    border-radius: 50px;
+    padding: 10px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 160px;
+}

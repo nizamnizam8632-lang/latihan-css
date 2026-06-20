@@ -1,0 +1,47 @@
+body {
+            height: 3000px;
+            margin: 0;
+        }
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background-color: white;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            justify-content: space-between;
+            padding: 0 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        .left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .photo {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+        }
+        .right {
+            display: flex;
+            gap: 10px;
+        }
+        .add {
+            background-color: #1877f2;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 5px;
+        }
+        .message {
+            background-color: #e4e6eb;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 5px;
+         }

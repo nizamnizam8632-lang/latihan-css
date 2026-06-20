@@ -1,0 +1,14 @@
+
+.grid-11b {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 20px;
+    row-gap: 10px;
+}
+
+.item{
+    background-color: pink;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+}

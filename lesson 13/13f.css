@@ -1,0 +1,77 @@
+.tweet-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  max-width: 460px;
+  width: 100%;
+}
+
+.tweet-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.username {
+  font-weight: bold;
+  font-size: 15px;
+  color: #111;
+}
+.userhandle {
+  font-size: 14px;
+  color: #555;
+}
+
+.tweet-text {
+  font-size: 15px;
+  color: #222;
+  line-height: 1.4;
+}
+
+.preview-card {
+  display: flex;
+  flex-direction: row;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.preview-thumbnail {
+  width: 100px;
+  height: 80px;
+  background: #bbb;
+  flex-shrink: 0;
+}
+
+.preview-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  padding: 10px 12px;
+}
+.preview-url {
+  font-size: 12px;
+  color: #888;
+}
+.preview-title {
+  font-size: 14px;
+  color: #111;
+  font-weight: 500;
+}

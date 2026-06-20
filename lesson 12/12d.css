@@ -1,0 +1,11 @@
+.flex4 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    border: 1px solid gray;
+}
+.box7 {
+    padding: 5 10px;
+    background-color: lightpink;
+}

@@ -1,0 +1,8 @@
+.flex3 {
+    display: flex;
+    justify-content: space-between;
+}
+.box6 {
+    background-color: lightpink;
+    padding: 10px;
+}

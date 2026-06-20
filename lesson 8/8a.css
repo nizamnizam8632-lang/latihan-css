@@ -1,0 +1,11 @@
+.name-input {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 4px;
+}
+
+.email-input {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 4px;
+}

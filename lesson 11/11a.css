@@ -1,0 +1,14 @@
+.box1{
+    background-color: lightblue;
+    border: 1px solid #333;
+}
+.box2{
+    background-color: lightcoral;
+    border: 1px solid #333;
+}
+
+.grid-11a {
+    display: grid;
+    grid-template-columns: 200px 75px;
+    margin-bottom: 20px;
+}

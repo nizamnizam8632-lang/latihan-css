@@ -1,0 +1,24 @@
+.free{
+    font-family: Arial;
+    font-weight: bold;
+}
+
+.user{
+ font-family: Arial;
+ color: gray;
+ margin-left: 10px;
+}
+
+.paragraph{
+    font-family: Arial;
+    padding-bottom: 15px;
+}
+
+.paragraph2{
+    font-family: Arial;
+}
+
+.tag{
+    font-family: Arial;
+    color: blue;
+}

@@ -1,0 +1,25 @@
+.price2{
+    font-family: Arial;
+    font-size: 24px; 
+}
+
+.dollar{
+    font-family: Arial;
+    font-size: 14px;
+    color: gray;
+}
+
+.price{
+    font-family: Arial;
+    color: green;
+}
+
+.after{
+    font-family: Arial;
+    color: gray;
+}
+
+.min{
+    font-family: Arial;
+    color: red;
+}

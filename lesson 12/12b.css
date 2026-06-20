@@ -1,0 +1,15 @@
+.flex2 {
+    display: flex;
+}
+.box3 {
+    width: 50px;
+    background-color: lightblue;
+}
+.box4 {
+    flex: 1;
+    background-color: lightpink;
+}
+.box5 {
+    width: 75px;
+    background-color: lightblue;
+}

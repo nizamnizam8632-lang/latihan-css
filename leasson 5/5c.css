@@ -1,0 +1,22 @@
+.html-CSS-course {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.Begginer-Pro {
+    font-size: 18px;
+    font-weight: normal;
+    color: gray;
+}
+
+.green-button {
+    background-color: green;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.green-button:hover {
+    background-color: darkgreen;
+}
